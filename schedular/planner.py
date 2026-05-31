@@ -14,7 +14,7 @@ and the charging stations within that sequence.
 """
 
 from __future__ import annotations
-from .engine import RouteInfo, Physics, BusSpec
+from .models import RouteInfo, Physics, BusSpec
 
 
 def build_charging_plan(
